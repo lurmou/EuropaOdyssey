@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="Simplified Chinese" nowhitespace="true" translatedname="中文(简体)">
+  <eo.ui.title>EuropaOdyssey 航行与平衡设置</eo.ui.title>
+  <eo.ui.presets>一键平衡预设</eo.ui.presets>
+  <eo.preset.deepsealife>深海生活（默认）</eo.preset.deepsealife>
+  <eo.preset.deepsealife.tooltip>推荐长航程默认配置：燃料 0.50×、老化 0.50×、航速 1.25×、航道怪 0.50×、扇区 2.00×、声呐 2.00×、常规物资 0.75×。</eo.preset.deepsealife.tooltip>
+  <eo.preset.vanillahardcore>原版硬核</eo.preset.vanillahardcore>
+  <eo.preset.vanillahardcore.tooltip>保留原版消耗、老化与刷怪压力（全 1.00×），仅开启大海域与远距探测扩展。</eo.preset.vanillahardcore.tooltip>
+  <eo.preset.relaxedvoyage>悠闲漫游</eo.preset.relaxedvoyage>
+  <eo.preset.relaxedvoyage.tooltip>侧重艇内生活与探索：燃料 0.30×、老化 0.30×、航速 1.35×、航道怪 0.30×、声呐 2.50×。</eo.preset.relaxedvoyage.tooltip>
+  <eo.ui.effectivefuel>当前战役总等效燃料消耗倍率（战役设置 × 模组滑块）：</eo.ui.effectivefuel>
+
+  <eo.ui.section.modules>核心模块开关</eo.ui.section.modules>
+  <eo.ui.section.consumption>持续消耗平衡</eo.ui.section.consumption>
+  <eo.ui.section.pacing>航行节奏与生态</eo.ui.section.pacing>
+  <eo.ui.section.exploration>海域尺度与探测</eo.ui.section.exploration>
+  <eo.ui.section.economy>经济与战利品</eo.ui.section.economy>
+  <eo.ui.section.performance>底层性能优化与诊断</eo.ui.section.performance>
+
+  <eo.setting.enable_big_sectors>启用大海域扇区生成</eo.setting.enable_big_sectors>
+  <eo.setting.enable_big_sectors.tooltip>允许按海域缩放滑块动态扩大常规航道关卡尺寸（Outpost 前哨站不受影响）。关闭后恢复原版海域尺寸。</eo.setting.enable_big_sectors.tooltip>
+  <eo.setting.enable_extended_sensors>启用三档远距声呐与光学探测</eo.setting.enable_extended_sensors>
+  <eo.setting.enable_extended_sensors.tooltip>启用三档量程动态声呐、自适应地形扫描与远距巨怪回波探测。若需与 Extended Sonar Range (ESR) 等全量覆盖声呐模组搭配，关闭本项并重启即可让出声呐钩子。</eo.setting.enable_extended_sensors.tooltip>
+  <eo.setting.enable_optical_periscope>启用潜望镜滚轮光学变焦与测距仪</eo.setting.enable_optical_periscope>
+  <eo.setting.enable_optical_periscope.tooltip>操作潜望镜或固定炮塔瞄具时允许鼠标滚轮无级光学变焦（中键复位），并在 HUD 底部显示实时测距与方位角。</eo.setting.enable_optical_periscope.tooltip>
+  <eo.setting.enable_macro_ecology>启用 A-Life 远距休眠巨怪追踪</eo.setting.enable_macro_ecology>
+  <eo.setting.enable_macro_ecology.tooltip>在玩家潜艇超出 DisableDistance 进入休眠的大型怪物继续进行低频宏生态巡航推演，并在远距主动声呐上投射微弱回波，接近时无缝唤醒衔接。</eo.setting.enable_macro_ecology.tooltip>
+  <eo.setting.enable_abyss_boss_basin>启用深渊 Boss 开放盆地地貌</eo.setting.enable_abyss_boss_basin>
+  <eo.setting.enable_abyss_boss_basin.tooltip>在大海域深渊区按关卡种子确定性雕塑一座开阔海底盆地并引导深渊浮岛绕开，为深渊领主提供宽敞可交战空域（不消耗联机同步随机数）。</eo.setting.enable_abyss_boss_basin.tooltip>
+  <eo.setting.enable_balance_sliders>启用深海生活平衡滑块</eo.setting.enable_balance_sliders>
+  <eo.setting.enable_balance_sliders.tooltip>运行期动态应用燃料消耗、自然老化、巡航推力、航道刷怪密度与常规物资倍率，绝不污染 .sub 潜艇存档。</eo.setting.enable_balance_sliders.tooltip>
+  <eo.setting.enable_anchor_save>启用锚泊存盘与多出口（Phase 3-4 预留）</eo.setting.enable_anchor_save>
+  <eo.setting.enable_anchor_save.tooltip>为后续 Phase 3-4 的母港折返、多出口过渡与安全锚泊点中途存盘预留总开关。</eo.setting.enable_anchor_save.tooltip>
+
+  <eo.setting.fuel_consumption_mult>反应堆燃料消耗倍率</eo.setting.fuel_consumption_mult>
+  <eo.setting.fuel_consumption_mult.tooltip>动态乘在 ReactorBase.GetFuelConsumption() 返回值上，与原版战役设置 FuelMultiplier 及天赋乘法叠加，不会修改潜艇或物品文件。</eo.setting.fuel_consumption_mult.tooltip>
+  <eo.setting.natural_deterioration_mult>设备自然老化倍率</eo.setting.natural_deterioration_mult>
+  <eo.setting.natural_deterioration_mult.tooltip>仅在设备未受强制破坏（ForceDeteriorationTimer &lt;= 0）时减缓自然老化与延长故障间隔；不削弱进水、战斗、过载与破坏伤害。</eo.setting.natural_deterioration_mult.tooltip>
+  <eo.setting.cruise_speed_mult>巡航推力补偿倍率</eo.setting.cruise_speed_mult>
+  <eo.setting.cruise_speed_mult.tooltip>仅在玩家潜艇引擎更新期间动态缩放推力，绝不修改 Engine.MaxForce 序列化字段。</eo.setting.cruise_speed_mult.tooltip>
+  <eo.setting.ambient_monster_density>常规航道刷怪密度</eo.setting.ambient_monster_density>
+  <eo.setting.ambient_monster_density.tooltip>仅调节主航道/支线航道的游弋怪物事件密度；遗迹、沉船、洞穴、深渊与信标站据点怪物保持原版强度。</eo.setting.ambient_monster_density.tooltip>
+  <eo.setting.sector_scale_mult>大海域扇区缩放倍率</eo.setting.sector_scale_mult>
+  <eo.setting.sector_scale_mult.tooltip>按 1.00×–3.00× 动态放大航道关卡宽高（宽度上限 260,000 px、高度上限 140,000 px），并在存档时自动还原原始尺寸以保安全。</eo.setting.sector_scale_mult.tooltip>
+  <eo.setting.sonar_range_mult>声呐量程倍率</eo.setting.sonar_range_mult>
+  <eo.setting.sonar_range_mult.tooltip>动态设定舰载三档声呐的中程/远程探测倍率（1.00×–3.50×，默认 2.00× 下对应 100m / 200m / 350m）并自动扩展地形网格搜索深度，绝不污染 .sub 潜艇存档。</eo.setting.sonar_range_mult.tooltip>
+  <eo.setting.routine_loot_mult>沉船/信标常规物资倍率</eo.setting.routine_loot_mult>
+  <eo.setting.routine_loot_mult.tooltip>调节沉船与信标站的常规自动刷新物资密度，抑制大海域多 POI 通胀；玩家潜艇、前哨站、遗迹与稀有任务/基因/外星物品不受削减。</eo.setting.routine_loot_mult.tooltip>
+
+  <eo.setting.enable_levelgen_opt>启用关卡生成 O(N²) 算法修复</eo.setting.enable_levelgen_opt>
+  <eo.setting.enable_levelgen_opt.tooltip>用空间网格与哈希集合替代 Level.Generate 内的平方级循环，显著缩短大海域生成时间。关闭可用于对比原版耗时。</eo.setting.enable_levelgen_opt.tooltip>
+  <eo.setting.enable_wall_chunking>启用墙体 16k 分块视锥剔除（仅客户端）</eo.setting.enable_wall_chunking>
+  <eo.setting.enable_wall_chunking.tooltip>按 16,000×16,000 空间分块构建墙体顶点缓存并按摄像机视野剔除不可见分块，大幅提升大海域帧率（重进关卡后生效）。</eo.setting.enable_wall_chunking.tooltip>
+  <eo.setting.verbose_perf_log>输出详细性能与诊断日志</eo.setting.verbose_perf_log>
+  <eo.setting.verbose_perf_log.tooltip>在 F3 控制台打印每次关卡生成耗时、转译位点状态以及分块剔除统计信息。</eo.setting.verbose_perf_log.tooltip>
+
+  <eo.sonar.tier.short>战术近程</eo.sonar.tier.short>
+  <eo.sonar.tier.medium>巡航中程</eo.sonar.tier.medium>
+  <eo.sonar.tier.long>深海远程</eo.sonar.tier.long>
+  <eo.sonar.tier.tooltip>点击切换声呐量程档位：战术近程（低噪）/ 巡航中程 / 深海远程（高噪大视野）。</eo.sonar.tier.tooltip>
+  <eo.periscope.optics>光学倍率</eo.periscope.optics>
+  <eo.periscope.range>距离</eo.periscope.range>
+  <eo.periscope.bearing>方位</eo.periscope.bearing>
+  <eo.sonar.macro.leviathan>巨型回波</eo.sonar.macro.leviathan>
+</infotexts>

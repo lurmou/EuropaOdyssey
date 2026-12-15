@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentpackage name="EuropaOdyssey" modversion="0.1.0" corepackage="False" gameversion="1.15.33.2">
+  <PluginInfo file="%ModDir%/PluginInfo.xml" />
+  <Text file="%ModDir%/Content/Texts/ChineseSimplified.xml" />
+  <Text file="%ModDir%/Content/Texts/English.xml" />
+</contentpackage>

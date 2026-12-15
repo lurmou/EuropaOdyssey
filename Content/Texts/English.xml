@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="English" nowhitespace="false" translatedname="English">
+  <eo.ui.title>EuropaOdyssey Voyage &amp; Balance Settings</eo.ui.title>
+  <eo.ui.presets>Balance Presets</eo.ui.presets>
+  <eo.preset.deepsealife>Deep Sea Life (Default)</eo.preset.deepsealife>
+  <eo.preset.deepsealife.tooltip>Recommended long-voyage preset: Fuel 0.50x, Deterioration 0.50x, Cruise 1.25x, Corridor Monsters 0.50x, Sector 2.00x, Sonar 2.00x, Routine Loot 0.75x.</eo.preset.deepsealife.tooltip>
+  <eo.preset.vanillahardcore>Vanilla Hardcore</eo.preset.vanillahardcore>
+  <eo.preset.vanillahardcore.tooltip>Keep vanilla consumption, deterioration, and monster pressure (all 1.00x) while keeping large sectors and extended sensors.</eo.preset.vanillahardcore.tooltip>
+  <eo.preset.relaxedvoyage>Relaxed Voyage</eo.preset.relaxedvoyage>
+  <eo.preset.relaxedvoyage.tooltip>Submarine life and exploration focus: Fuel 0.30x, Deterioration 0.30x, Cruise 1.35x, Corridor Monsters 0.30x, Sonar 2.50x.</eo.preset.relaxedvoyage.tooltip>
+  <eo.ui.effectivefuel>Effective Campaign Fuel Consumption (Campaign × Mod Slider):</eo.ui.effectivefuel>
+
+  <eo.ui.section.modules>Core Module Toggles</eo.ui.section.modules>
+  <eo.ui.section.consumption>Sustained Consumption</eo.ui.section.consumption>
+  <eo.ui.section.pacing>Voyage Pacing &amp; Ecology</eo.ui.section.pacing>
+  <eo.ui.section.exploration>Sector Scale &amp; Detection</eo.ui.section.exploration>
+  <eo.ui.section.economy>Economy &amp; Loot</eo.ui.section.economy>
+  <eo.ui.section.performance>Performance &amp; Diagnostics</eo.ui.section.performance>
+
+  <eo.setting.enable_big_sectors>Enable Big Sector Generation</eo.setting.enable_big_sectors>
+  <eo.setting.enable_big_sectors.tooltip>Dynamically scales navigable connection levels according to the sector scale slider (Outposts are untouched). Disable to restore vanilla sector sizes.</eo.setting.enable_big_sectors.tooltip>
+  <eo.setting.enable_extended_sensors>Enable Three-Tier Extended Sonar &amp; Optics</eo.setting.enable_extended_sensors>
+  <eo.setting.enable_extended_sensors.tooltip>Enables 3-tier dynamic submarine sonar range, adaptive terrain grid scanning, and long-range echoes. Turn off and restart if yielding sonar hooks to mods like Extended Sonar Range (ESR).</eo.setting.enable_extended_sensors.tooltip>
+  <eo.setting.enable_optical_periscope>Enable Optical Zoom Periscope &amp; Rangefinder</eo.setting.enable_optical_periscope>
+  <eo.setting.enable_optical_periscope.tooltip>Enables smooth scroll-wheel optical zoom (middle-click to reset) and a bottom rangefinder/bearing HUD when operating periscopes or fixed turrets.</eo.setting.enable_optical_periscope.tooltip>
+  <eo.setting.enable_macro_ecology>Enable A-Life Dormant Monster Echoes</eo.setting.enable_macro_ecology>
+  <eo.setting.enable_macro_ecology.tooltip>Simulates out-of-range large monsters in a lightweight A-Life patrol layer and projects faint long-range active sonar echoes before seamless wakeup.</eo.setting.enable_macro_ecology.tooltip>
+  <eo.setting.enable_abyss_boss_basin>Enable Abyss Boss Arena Basin</eo.setting.enable_abyss_boss_basin>
+  <eo.setting.enable_abyss_boss_basin.tooltip>Deterministically carves an open seafloor arena basin inside large abyss zones and routes abyss islands around it without touching synced RNG.</eo.setting.enable_abyss_boss_basin.tooltip>
+  <eo.setting.enable_balance_sliders>Enable Deep-Sea Balance Sliders</eo.setting.enable_balance_sliders>
+  <eo.setting.enable_balance_sliders.tooltip>Applies fuel, deterioration, cruise thrust, corridor monster density, and routine loot multipliers dynamically at runtime without polluting .sub saves.</eo.setting.enable_balance_sliders.tooltip>
+  <eo.setting.enable_anchor_save>Enable Anchor Save &amp; Multi-Exit (Phase 3-4)</eo.setting.enable_anchor_save>
+  <eo.setting.enable_anchor_save.tooltip>Master toggle reserved for Phase 3-4 outpost backtracking, multi-exit transitions, and safe anchor checkpointing.</eo.setting.enable_anchor_save.tooltip>
+
+  <eo.setting.fuel_consumption_mult>Reactor Fuel Consumption</eo.setting.fuel_consumption_mult>
+  <eo.setting.fuel_consumption_mult.tooltip>Dynamically scales ReactorBase.GetFuelConsumption() on top of vanilla CampaignSettings.FuelMultiplier and talents without editing sub/item files.</eo.setting.fuel_consumption_mult.tooltip>
+  <eo.setting.natural_deterioration_mult>Natural Deterioration</eo.setting.natural_deterioration_mult>
+  <eo.setting.natural_deterioration_mult.tooltip>Slows natural aging and extends breakdown timers only when ForceDeteriorationTimer &lt;= 0; flood, combat, overload, and sabotage damage remain unchanged.</eo.setting.natural_deterioration_mult.tooltip>
+  <eo.setting.cruise_speed_mult>Cruise Thrust Compensation</eo.setting.cruise_speed_mult>
+  <eo.setting.cruise_speed_mult.tooltip>Dynamically scales thrust during player submarine Engine.Update without altering serialized Engine.MaxForce properties.</eo.setting.cruise_speed_mult.tooltip>
+  <eo.setting.ambient_monster_density>Ambient Corridor Monster Density</eo.setting.ambient_monster_density>
+  <eo.setting.ambient_monster_density.tooltip>Adjusts wandering monster events along MainPath/SidePath corridors only; Ruins, Wrecks, Caves, Abyss, and Beacon Stations keep full vanilla intensity.</eo.setting.ambient_monster_density.tooltip>
+  <eo.setting.sector_scale_mult>Sector Scale Multiplier</eo.setting.sector_scale_mult>
+  <eo.setting.sector_scale_mult.tooltip>Scales navigable level dimensions between 1.00x and 3.00x (clamped to 260,000 px width and 140,000 px height) and restores vanilla size on campaign save.</eo.setting.sector_scale_mult.tooltip>
+  <eo.setting.sonar_range_mult>Sonar Range Multiplier</eo.setting.sonar_range_mult>
+  <eo.setting.sonar_range_mult.tooltip>Runtime multiplier (1.00x-3.50x) for medium/long submarine sonar tiers (default 2.00x yields 100m / 200m / 350m) and adaptive terrain grid depth without editing .sub saves.</eo.setting.sonar_range_mult.tooltip>
+  <eo.setting.routine_loot_mult>Routine Wreck/Beacon Loot</eo.setting.routine_loot_mult>
+  <eo.setting.routine_loot_mult.tooltip>Scales routine auto-placed loot in Wrecks and Beacon Stations to curb multi-POI inflation while protecting player subs, outposts, ruins, and rare mission/alien/genetic items.</eo.setting.routine_loot_mult.tooltip>
+
+  <eo.setting.enable_levelgen_opt>Enable Level.Generate O(N²) Fix</eo.setting.enable_levelgen_opt>
+  <eo.setting.enable_levelgen_opt.tooltip>Replaces quadratic loops inside Level.Generate with spatial grid and HashSet lookups for fast large-sector generation. Toggle off to compare vanilla timings.</eo.setting.enable_levelgen_opt.tooltip>
+  <eo.setting.enable_wall_chunking>Enable 16k Wall Frustum Chunking (Client)</eo.setting.enable_wall_chunking>
+  <eo.setting.enable_wall_chunking.tooltip>Partitions level wall vertex buffers into 16,000x16,000 spatial chunks and culls off-screen chunks every frame (takes effect on next level load).</eo.setting.enable_wall_chunking.tooltip>
+  <eo.setting.verbose_perf_log>Verbose Performance Logging</eo.setting.verbose_perf_log>
+  <eo.setting.verbose_perf_log.tooltip>Prints level generation timings, transpiler status, and chunk culling stats to the F3 debug console.</eo.setting.verbose_perf_log.tooltip>
+
+  <eo.sonar.tier.short>SHORT</eo.sonar.tier.short>
+  <eo.sonar.tier.medium>CRUISE</eo.sonar.tier.medium>
+  <eo.sonar.tier.long>DEEP</eo.sonar.tier.long>
+  <eo.sonar.tier.tooltip>Click to cycle sonar range tier: Short (low noise) / Cruise / Deep (long range, louder ping).</eo.sonar.tier.tooltip>
+  <eo.periscope.optics>OPTICS</eo.periscope.optics>
+  <eo.periscope.range>RNG</eo.periscope.range>
+  <eo.periscope.bearing>BRG</eo.periscope.bearing>
+  <eo.sonar.macro.leviathan>LEVIATHAN ECHO</eo.sonar.macro.leviathan>
+</infotexts>

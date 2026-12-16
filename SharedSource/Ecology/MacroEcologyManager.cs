@@ -407,6 +407,7 @@ namespace EuropaOdyssey.Ecology
                         ? (MacroSignatureTier)tiers[i]
                         : MacroSignatureTier.None;
                     if (tier == MacroSignatureTier.None) { continue; }
+                    if (!float.IsFinite(xs[i]) || !float.IsFinite(ys[i])) { continue; }
 
                     ClientRemoteAgents.Add(new MacroAgentState
                     {
